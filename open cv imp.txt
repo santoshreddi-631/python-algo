@@ -1,0 +1,27 @@
+import cv2
+	.imread
+	.imwrite
+	.imdisplay
+	.GaussianBlur(img , (25,25),0)
+	.rectangle(src,srtpoint,endpoint,color,thickness) ->> .rectangle(img,(x,y)(x+w , y+h),(0,255),2)
+	.findContours(srcImgecopy.contourRetrivealMode,cont
+	.putText(src,text,postion,font,fontsize,color,thickness)
+	.VideoCapture(1) # instalize the cam 
+import imutils
+	.resize()
+
+
+
+
+
+import cv2
+vs=cv2.VideoCapture(1) # instalize the cam 
+while true:
+	_,img=vs.read()# reading the frame   vs.read()->>given flag
+	cv2.imshow("VideoStream",img)
+	key = cv2.waitkey(1) & 0xFF
+	if key == ord("q"):
+		break
+
+vs.release() #
+cv2.destroyAllwindows()
